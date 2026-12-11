@@ -1,0 +1,70 @@
+# Emerald Ash — Custom btop Theme (Deep Forest -> Turquoise Emerald -> Pigeon-Blood Ruby)
+
+theme[main_bg]="#06090a"
+theme[main_fg]="#cfd9d7"
+theme[title]="#edf4f2"
+theme[hi_fg]="#4cc7b8"
+theme[selected_bg]="#162f30"
+theme[selected_fg]="#74e0d3"
+theme[inactive_fg]="#6c7e7c"
+theme[graph_text]="#a6b5b2"
+theme[meter_bg]="#11181a"
+theme[proc_misc]="#7d8f8d"
+
+# Box outlines — cohesive emerald-slate & crimson accents
+theme[cpu_box]="#4cc7b8"
+theme[mem_box]="#5ab386"
+theme[net_box]="#629bb8"
+theme[proc_box]="#d4554e"
+theme[div_line]="#1f2d2e"
+
+# Temperature graph: Wet Forest Leaf -> Antique Gold -> Pigeon-Blood Ruby
+theme[temp_start]="#5ab386"
+theme[temp_mid]="#cbb068"
+theme[temp_end]="#d4554e"
+
+# CPU graph: Deep Jade -> Turquoise Emerald -> Crimson Ruby Peak
+theme[cpu_start]="#2b7a68"
+theme[cpu_mid]="#4cc7b8"
+theme[cpu_end]="#d4554e"
+
+# Memory / Disk meters
+theme[free_start]="#1f5450"
+theme[free_mid]="#4cc7b8"
+theme[free_end]="#74e0d3"
+
+theme[cached_start]="#3a6b82"
+theme[cached_mid]="#629bb8"
+theme[cached_end]="#85bbd6"
+
+theme[available_start]="#5ab386"
+theme[available_mid]="#cbb068"
+theme[available_end]="#cf8453"
+
+theme[used_start]="#4cc7b8"
+theme[used_mid]="#cf8453"
+theme[used_end]="#d4554e"
+
+# Network graphs
+theme[download_start]="#2b7a68"
+theme[download_mid]="#4cc7b8"
+theme[download_end]="#74e0d3"
+
+theme[upload_start]="#8a3836"
+theme[upload_mid]="#d4554e"
+theme[upload_end]="#eb7670"
+
+# Process gradient
+theme[process_start]="#4cc7b8"
+theme[process_mid]="#629bb8"
+theme[process_end]="#d4554e"
+
+# Spectrum shades
+theme[gradient_color_0]="#06090a"
+theme[gradient_color_1]="#11181a"
+theme[gradient_color_2]="#162f30"
+theme[gradient_color_3]="#2b5954"
+theme[gradient_color_4]="#4cc7b8"
+theme[gradient_color_5]="#74e0d3"
+theme[gradient_color_6]="#a6b5b2"
+theme[gradient_color_7]="#edf4f2"

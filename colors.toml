@@ -1,0 +1,37 @@
+# Emerald Ash — Obsidian Forest, Turquoise Emerald & Pigeon-Blood Ruby
+mode = "dark"
+
+accent = "#4cc7b8"
+selection = "#162f30"
+muted = "#6c7e7c"
+
+background = "#06090a"
+dark_background = "#040607"
+darker_background = "#020404"
+lighter_background = "#11181a"
+
+foreground = "#cfd9d7"
+dark_foreground = "#7d8f8d"
+light_foreground = "#a6b5b2"
+bright_foreground = "#edf4f2"
+
+hyprland_active_border = "rgba(5ce0d0ee) rgba(2a877dee) rgba(0e2424ee) 45deg"
+hyprland_inactive_border = "#1b2a2b"
+
+red = "#d4554e"
+orange = "#cf8453"
+yellow = "#cbb068"
+green = "#5ab386"
+cyan = "#4cc7b8"
+blue = "#629bb8"
+magenta = "#a67eb5"
+brown = "#997859"
+
+bright_red = "#eb7670"
+bright_orange = "#e6a072"
+bright_yellow = "#e3ca86"
+bright_green = "#7cd1a6"
+bright_cyan = "#74e0d3"
+bright_blue = "#85bbd6"
+bright_magenta = "#c29ed1"
+bright_brown = "#ad8e70"
